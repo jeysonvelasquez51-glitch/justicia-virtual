@@ -1,0 +1,86 @@
+[Inicio](../README.md) · [Características](caracteristicas.md) · [Instalación](instalacion.md) · **Novedades** · [Historia](historia.md) · [Seguridad](seguridad.md) · [Preguntas](preguntas.md)
+
+---
+
+# Novedades
+
+Lo nuevo de cada versión, de la más reciente a la más antigua. El resumen de todas las versiones está en [Historia](historia.md).
+
+## Versión 3.0.0 · noviembre de 2026
+
+### Entrar sin conexión cuando el SGDE falla
+Si el SGDE no valida la contraseña (o no responde), se entra sin conexión con
+la contraseña de la última entrada válida de ESA cuenta (de los últimos 7
+días). Sale un aviso: hasta que el SGDE la valide, los expedientes del SGDE no
+se pueden abrir (los de la nube sí). La suite reintenta sola cada minuto y
+avisa cuando ya se puede. Lo mismo en el Visor de procesos.
+
+### «Por decidir» más claro
+- Ya no muestra lo que una regla resolvió («Solo revisar»): queda como registro, porque no hay nada que decidir.
+- Una fila guardada solo con una nota sale de «Falta decidir».
+- «Dónde mirarlo» dice el libro, la hoja y la fila de la base del juzgado de donde salió el dato.
+- Las compensaciones en duda quedan en un solo PDF, y cada fila dice qué constancia mirar y en qué página.
+- Se resuelven solos el radicado que la Rama da como «registrado por error» y la cédula con dos documentos pegados (cuando se puede saber cuál es).
+
+### Estados y listados
+- La vista Estados muestra solo lo publicado: los registros del juzgado que el listado oficial no trae quedan en el historial del proceso, y lo de la hoja de secretaría va a memoriales u oficios.
+- «Origen» dice el libro y la hoja de la base de donde salió.
+- La recepción de un memorial se une con el memorial del mismo día.
+- Cada fila de los listados se cruza por número Y partes; lo que no cuadra se verifica en la Rama y, si hace falta, en el expediente.
+
+### Base del juzgado: entrega
+La base puede llegar «en desarrollo»: se usa, pero todavía no se regenera ni
+saca la foto desde el juzgado. Cuando se libera, el equipo principal del
+juzgado la recibe sola y desde ahí la edita y saca la foto diaria.
+
+### La suite unificada
+
+Esta entrega reúne las herramientas en UN SOLO PROGRAMA, la suite, con sus
+módulos. Las herramientas sueltas (Descargar Memoriales, Organizador de
+Demandas y Cargador SGDE 2.2.1) dejan de actualizarse: todo lo que hacían
+sigue en la suite.
+
+#### Un programa, varios módulos
+- DM  Descargar Memoriales
+- MC  Motor Clasificador (nuevo)
+- OD  Organizador de Demandas
+- CE  Cargar Expediente (antes Cargador SGDE)
+- EO  Elaboración de Oficios (nuevo)
+- BS  Bases SQLite (nuevo)
+
+Cada equipo abre los módulos que trae su licencia. La primera persona que
+entra es la administradora del equipo: da de alta a las demás y decide qué
+módulos usa cada una. Toda la configuración (correo, cuenta del SGDE, sesión
+de Microsoft, flujos, marcado) es POR JUZGADO: un equipo puede trabajar con
+varios juzgados sin que se mezclen.
+
+#### Motor Clasificador (MC)
+Lee cada memorial descargado, propone su categoría y sus datos con la IA del
+despacho (Copilot de Microsoft 365), lo ubica en el proceso con la base del
+juzgado y lo nombra según el protocolo. Contesta las solicitudes que el
+despacho configure (radicado, enlace del expediente, autos), remite lo que es
+de otro despacho y deja la constancia. Con «Enviar sin revisar» solo sale solo
+lo SEGURO; lo dudoso queda en borrador para revisarlo.
+
+#### Vigía del correo
+Con la suite abierta, cada correo nuevo del buzón del juzgado pasa solo por la
+cadena: se descarga, se clasifica y se sube al expediente. Lo dudoso se le
+pregunta al usuario, con el motivo. Puede avisar al celular (app ntfy, se
+suscribe con un código QR) de lo urgente, como una tutela nueva. Da UN informe
+por día, o cuando se lo pida.
+
+#### Bases SQLite (BS) y Visor de procesos
+BS arma la base de procesos, tutelas e incidentes del juzgado con sus libros,
+su carpeta de expedientes, los estados publicados y las consultas de la Rama.
+Lo que no se resuelve por regla queda en «Por decidir».
+
+El Visor de procesos ahora se instala APARTE, con su propio instalador. Cada
+integrante del despacho entra con la invitación que le da el administrador y
+su usuario del SGDE. La base viaja cifrada en la carpeta compartida del
+juzgado.
+
+#### Cargar Expediente (CE)
+Si el expediente no está en el SGDE, sube a su carpeta de SharePoint u
+OneDrive. Con la opción «Normalizar expediente» (en MC), antes de subir ordena
+el expediente con las reglas del Organizador: instancia, cuadernos y
+documentos numerados.
