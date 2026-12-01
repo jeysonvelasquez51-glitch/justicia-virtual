@@ -1,0 +1,14 @@
+{
+  "version": "0.1.1",
+  "tag": "visor-v0.1.1",
+  "notas": [
+    "Nueva casa de las actualizaciones: repo justicia-virtual"
+  ],
+  "instalador": {
+    "archivo": "Instalar-Visor-de-procesos.exe",
+    "bytes": 5716162,
+    "sha256": "6c3a2be64d3724f6f3637a4d3a04cb20e988cececcb8bbc8fa7b23e04a545253",
+    "firma": "mPIz3cusKAcRa2GTh/+ceHFldpO4wxMh4n5OXP8aMhuOq7+pZ66c+NgzgIOTeE/H7BtK6qzweUiijsvhf/7YDg==",
+    "url": "https://github.com/jeysonvelasquez51-glitch/justicia-virtual/releases/download/visor-v0.1.1/Instalar-Visor-de-procesos.exe"
+  }
+}
