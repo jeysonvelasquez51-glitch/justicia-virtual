@@ -1,0 +1,31 @@
+{
+  "formato": 1,
+  "serie": "20261207-070758",
+  "version": 0,
+  "completa": {
+    "version": 0,
+    "filas": {
+      "directorio_cifrado": 1,
+      "entidades": 925,
+      "frecuencia": 0,
+      "meta": 7,
+      "rues_c": 9466228,
+      "rues_correo": 873,
+      "rues_txt": 23
+    },
+    "bytes_db": 1386315776,
+    "archivo": "referencia-20261207-070758-v0.db.zst",
+    "tag": "referencia-2026-12-07",
+    "compresion": "zstd",
+    "bytes": 499867243,
+    "sha256": "4ff4b9172384ae9b181f47e2f4183aff403e11395ca882d45aacf140346e4507",
+    "url": "https://github.com/jeysonvelasquez51-glitch/justicia-virtual/releases/download/referencia-2026-12-07/referencia-20261207-070758-v0.db.zst"
+  },
+  "deltas": [],
+  "generado": "2026-12-07T07:07:58",
+  "notas": [
+    "Primera referencia común: RUES completo (07-12-2026), directorio 13.573 despachos, entidades"
+  ],
+  "repo": "jeysonvelasquez51-glitch/justicia-virtual",
+  "firma": "4VYrR+4hjt0PZuRC/SU0mn7DACYiDxtNM9/DI8tS8GScYZkeOju/04l589dG9SCCRnklHSp7khur63ZtterUAg=="
+}
