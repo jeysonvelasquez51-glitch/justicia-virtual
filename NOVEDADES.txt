@@ -1,4 +1,77 @@
-NOVEDADES  —  Justicia Virtual · LegalTools  (suite 3.0.0)
+NOVEDADES  —  Justicia Virtual · LegalTools  (suite 3.0.1)
+=========================================================
+
+INFORMES SOLO CUANDO SE PIDEN
+--------------------------------------------------------
+   -  Ningún módulo escribe un Excel al terminar. DM, MC y OD tienen el
+      botón «Informe Excel» (lo del día) y «Otro rango…» (desde / hasta).
+   -  Si los módulos trabajaron encadenados, sale UN informe de toda la
+      cadena; si trabajó uno solo, el suyo.
+   -  Un mismo formato para todos: Subidos, No subidos (error), No subidos
+      (justificación) y Pendientes, con la carpeta de Outlook y el asunto.
+      Las hojas sin filas no salen; el Resumen las cuenta en 0.
+
+
+MOTOR CLASIFICADOR (MC)
+--------------------------------------------------------
+   -  Insolvencias: el deudor se compara solo con nuestro demandado y solo
+      en procesos ordinarios. Hace falta al menos un nombre y un apellido;
+      cédula o NIT, nombres y apellidos se contrastan juntos y una
+      contradicción descarta. Un aviso con varios deudores se revisa uno a uno.
+   -  Los pedidos generales («a todos los juzgados») van a insolvencias; un
+      boletín que no pide nada a los juzgados queda como informativo.
+   -  Los memoriales de procesos archivados, terminados o remitidos van al
+      panel de dudas con la respuesta propuesta.
+   -  Ya no se crean borradores: las respuestas y los reenvíos a otro
+      despacho se envían desde el panel de dudas («Enviar respuesta»,
+      «Reenviar al despacho»), con «Razón de la decisión» y «Confirmar».
+   -  Lo «A revisión» llega al panel en el momento; las dudas se cierran
+      solas cuando MC vuelve a decidir el documento.
+   -  Marcado en Outlook más rápido: lo que no está en su carpeta se busca
+      en todo el buzón en segundo plano.
+   -  «Detener» detiene de verdad; lo decidido queda anotado.
+   -  Menos consultas a Copilot: si el remitente ya dice qué es (un banco,
+      Supernotariado) y el radicado está claro, se decide sin IA. Lo que sí
+      va a Copilot se pregunta de a varios documentos a la vez, también
+      cuando MC trabaja encadenado con DM.
+   -  Respuestas de bancos: más bancos reconocidos, y las que llegan por un
+      tercero (p. ej. Procesos y Canje) quedan con el banco que nombra el
+      correo.
+
+
+CARGAR EXPEDIENTE (CE)
+--------------------------------------------------------
+   -  Encadenado con MC, sube también lo que quedó listo en corridas
+      anteriores.
+   -  Los procesos archivados ya no quedan pendientes para reanudar: se
+      resuelven en el panel de dudas.
+
+
+DESCARGAR MEMORIALES (DM)
+--------------------------------------------------------
+   -  No repite correos ya procesados.
+   -  Google Drive: se consulta a Copilot antes de bajar (como SharePoint y
+      OneDrive) y se descarga directo, sin navegador.
+   -  Todo PDF lleva el identificador de su correo.
+   -  Se ve el avance del OCR.
+   -  El OCR ajusta solo cuántos documentos trabaja a la vez según la
+      memoria y el procesador libres, mientras corre.
+   -  Los correos .msg se leen con un lector propio de la suite.
+
+
+BASE DEL JUZGADO (BS)
+--------------------------------------------------------
+   -  La base llega atada al equipo principal del juzgado; mientras está
+      «en espera», ese equipo ya crea los miembros.
+   -  «Importar base…» con un solo selector: la suite reconoce el archivo.
+   -  Foto más liviana: un cambio de miembros no reescribe la foto entera.
+   -  La suite sube la foto directo a SharePoint (retoma si se corta) y
+      avisa si lleva más de 15 minutos sin subir.
+   -  Las bases se guardan cifradas. Foto diaria por juzgado.
+
+
+
+LO QUE TRAJO LA 3.0.0
 =========================================================
 
 ENTRAR SIN CONEXIÓN CUANDO EL SGDE FALLA
