@@ -1,6 +1,14 @@
 NOVEDADES  —  Justicia Virtual · LegalTools  (suite 3.0.1)
 =========================================================
 
+ABRIR LA SUITE
+--------------------------------------------------------
+   -  Abre más rápido: se prepara una sola vez por versión, no en cada
+      apertura.
+   -  Si se vuelve a abrir apenas cerrada, espera a que termine de cerrarse
+      y abre; antes no hacía nada.
+
+
 INFORMES SOLO CUANDO SE PIDEN
 --------------------------------------------------------
    -  Ningún módulo escribe un Excel al terminar. DM, MC y OD tienen el
